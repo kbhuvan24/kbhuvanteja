@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with **Kubernetes Configurations**
 - 💬 Ask me about ... **AWS, GCP and any other Cloud Technologies**
-- 📫 How to reach me: **+91 9492676220**
+- 📫 How to reach me: **+91 9492676220** **bhuvanteja24@gmail.com**
 - My Google Badges : [GoogleCloud](https://www.cloudskillsboost.google/public_profiles/6a48b1a3-75fd-4abe-8741-4f8a862b96e2)
 
 Meet Bhuvan, a passionate software engineer with almost 2 years of experience in the field. Based in Bangalore, India's very own Silicon Valley, Bhuvan is a student by nature and an Engineer by profession.
