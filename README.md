@@ -11,7 +11,7 @@
 
 <img align="right" src="https://github.com/kbhuvanteja/kbhuvanteja/blob/main/devtype.gif" width="280"/>
 
-I am a forward-thinking **Site Reliability Engineer (SRE) & DevOps Professional** based in Bangalore, India's Silicon Valley. With **3+ years of experience** bridging the gap between development and operations, I specialize in designing, automating, and securing highly available cloud infrastructures across **AWS** and **GCP**. 
+I am a forward-thinking **Site Reliability Engineer (SRE) & DevOps Professional** based in Hyderabad, Telangana, India. With **3+ years of experience** bridging the gap between development and operations, I specialize in designing, automating, and securing highly available cloud infrastructures across **AWS** and **GCP**. 
 
 🚀 **My Edge:** I actively integrate modern **AI tools (GitHub Copilot, ChatGPT, Claude, AIOps)** into my daily engineering workflows to accelerate Infrastructure-as-Code (IaC) scripting, optimize cloud resource provisioning, and automate complex incident resolutions.
 
@@ -33,6 +33,25 @@ I am a forward-thinking **Site Reliability Engineer (SRE) & DevOps Professional*
 
 ---
 
+### 🚀 Sample Projects & Architectural Use Cases
+
+#### 1. AI-Driven Auto-Remediation Pipeline (Self-Healing Infrastructure)
+* **Tech Stack:** Python, Kubernetes, Prometheus, AWS Lambda, ChatGPT API, Webhooks.
+* **Use Case:** To reduce manual on-call fatigue by automatically resolving common infrastructure alerts (e.g., Disk Space Full, OOMKilled Pods).
+* **Explanation:** Engineered a closed-loop remediation system. When Prometheus triggers a specific alert, it hits an AWS Lambda webhook. The Lambda function queries an LLM to validate the anomaly context, runs an automated diagnostic script, and applies the fix (e.g., clearing temporary caches or gracefully restarting the pod) without human intervention, reducing MTTR by over 60%.
+
+#### 2. Scalable IIoT Data Ingestion & Processing Platform
+* **Tech Stack:** AWS IoT Core, Kinesis, DynamoDB, Terraform, GitHub Actions.
+* **Use Case:** A highly available backend designed to securely ingest and process millions of MQTT messages from industrial manufacturing sensors.
+* **Explanation:** Designed an event-driven architecture using AWS serverless services. Utilized GitHub Copilot to rapidly prototype Terraform configurations for the entire AWS ecosystem. Set up automated CI/CD pipelines to ensure seamless updates to data processing Lambdas, guaranteeing 99.99% uptime for cross-domain data streaming.
+
+#### 3. Multi-Region Kubernetes Disaster Recovery Setup
+* **Tech Stack:** AWS EKS, GCP GKE, Velero, Route53, Helm.
+* **Use Case:** Ensuring zero data loss and minimal downtime for mission-critical applications during a regional cloud outage.
+* **Explanation:** Established an active-passive cross-cloud disaster recovery architecture. Used Velero for automated, scheduled state backups from AWS EKS to an S3 bucket, configured to easily restore onto a standby GCP GKE cluster. Implemented automated DNS failover routing via Route53 to redirect traffic during a disaster event.
+
+---
+
 ### 🛠️ Core Competencies & Tech Stack
 
 **Cloud Providers & Services** ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![GCP](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS IoT](https://img.shields.io/badge/AWS%20IoT-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
@@ -50,12 +69,4 @@ I am a forward-thinking **Site Reliability Engineer (SRE) & DevOps Professional*
 <div align="center">
   <a href="https://techmagnets.com/"><img src="https://img.shields.io/badge/My_Portfolio-000?style=for-the-badge&logo=codeigniter&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/bhuvan-teja"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.cloudskillsboost.google/public_profiles/6a48b1a3-75fd-4abe-8741-4f8a862b96e2"><img src="https://img.shields.io/badge/Google_Cloud_Skills-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Badge"/></a>
-  <a href="https://developers.google.com/profile/u/bhuvantejak"><img src="https://img.shields.io/badge/GDG_Profile-DB4437?style=for-the-badge&logo=google&logoColor=white" alt="GDG Profile"/></a>
-</div>
-
-<br>
-
-<p align="center">
-  <img src="https://github.com/kbhuvanteja/kbhuvanteja/blob/main/developer-recruiters.gif" width="450"/>
-</p>
+  <a href="https://www.cloudskills
